@@ -1,0 +1,10 @@
+# title: Orbits
+# about: 1100 short arcs whose radius breathes on a fast sine, left as a chain of orbits.
+"#080a10" background
+1.5 width
+
+1100 repeat
+  i 0.62 * 75 58 hsl color
+  110 i 2.7 * sin 55 * +
+  4 arc
+end

@@ -1,0 +1,39 @@
+# title: Hilbert
+# about: A level-6 Hilbert curve, from the two rules of its L-system written as recursive words.
+"#0b0d12" background
+"#e0a458" color
+2.2 width
+
+( A -> + B F - A F A - F B + )
+: a
+  dup 0 = if drop
+  else
+    90 lt
+    1- dup b
+    8 fd 90 rt
+    dup a
+    8 fd
+    dup a
+    90 rt
+    8 fd
+    b
+    90 lt
+  end ;
+
+( B -> - A F + B F B + F A - )
+: b
+  dup 0 = if drop
+  else
+    90 rt
+    1- dup a
+    8 fd 90 lt
+    dup b
+    8 fd
+    dup b
+    90 lt
+    8 fd
+    a
+    90 rt
+  end ;
+
+6 a

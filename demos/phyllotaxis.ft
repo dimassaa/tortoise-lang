@@ -1,0 +1,12 @@
+# title: Phyllotaxis
+# about: 900 dots placed by the golden angle, with a hue and radius that grow outward.
+"#05060a" background
+
+900 repeat
+  pu
+  i 137.508 * seth
+  6 i sqrt * fd
+  i 0.4 * 78 60 hsl color
+  i 900 / sqrt 1.8 * 2.4 + dot
+  home
+end

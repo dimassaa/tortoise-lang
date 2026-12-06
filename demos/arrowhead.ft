@@ -1,0 +1,22 @@
+# title: Arrowhead
+# about: The Sierpinski arrowhead curve. Two mutually recursive words at 60 degrees.
+"#0c0c10" background
+"#e2725b" color
+2.4 width
+
+: sa
+  dup 0 = if drop 6 fd
+  else
+    1- dup sb 60 rt
+    dup sa 60 rt
+    sb
+  end ;
+: sb
+  dup 0 = if drop 6 fd
+  else
+    1- dup sa 60 lt
+    dup sb 60 lt
+    sa
+  end ;
+
+7 sa

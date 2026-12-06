@@ -1,0 +1,22 @@
+# title: Truchet
+# about: A 12x12 grid of randomly oriented quarter-arc tiles, gold against teal.
+"#0b0f14" background
+3 seed
+3 width
+
+144 repeat
+  pu 0 seth
+  i 12 mod 40 *
+  i 12 / floor 40 *
+  setxy
+  rand 0.5 <
+  if
+    "#e2a55c" color
+    pu 0 seth 20 fd 90 seth pd 20 90 arc
+    pu 180 seth 40 bk pd 20 -90 arc
+  else
+    "#4fb3bf" color
+    pu 0 seth 20 fd 90 seth pd 20 -90 arc
+    pu 0 seth 40 bk pd 20 90 arc
+  end
+end

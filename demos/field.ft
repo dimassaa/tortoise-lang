@@ -1,0 +1,22 @@
+# title: Field
+# about: 1296 short dashes on a 36x36 grid, swept into broad sine currents and tinted left to right.
+"#07090d" background
+2 width
+
+: cell-x i 36 mod 18 * ;
+: cell-y i 36 / floor 18 * ;
+
+1296 repeat
+  pu
+  cell-x cell-y setxy
+  cell-x 0.6 * sin 100 *
+  cell-y 0.5 * cos 80 * +
+  90 +
+  dup >r seth
+  cell-x 0.24 * 30 + 72 62 hsl color
+  6.5 bk
+  pd
+  13 fd
+  pu
+  r> drop
+end

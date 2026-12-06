@@ -1,0 +1,29 @@
+# title: Mandala
+# about: 24 filled kite petals. Each petal is four straight moves from the origin and one fill.
+"#07070c" background
+"#d9a441" color
+1.4 width
+
+: petal
+  >r
+  pu home pd
+  r@ 18 + cos 55 *
+  r@ 18 + sin 55 *
+  setxy
+  r@ cos 120 *
+  r@ sin 120 *
+  setxy
+  r@ 18 - cos 55 *
+  r@ 18 - sin 55 *
+  setxy
+  0 0 setxy
+  fill
+  r> drop ;
+
+24 repeat
+  i 15 * 70 58 hsl color
+  i 15 * petal
+end
+
+"#f6e7c1" color
+0 0 setxy 9 dot

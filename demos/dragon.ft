@@ -1,0 +1,17 @@
+# title: Dragon
+# about: The Heighway dragon. Two words are enough because the curve reverses its own turns.
+"#0b0d12" background
+"#6fd3c7" color
+1.8 width
+
+( F(n) = F(n-1) R H(n-1) )
+: df
+  dup 0 = if drop 5 fd
+  else 1- dup df 90 rt dh end ;
+
+( H(n) = F(n-1) L H(n-1) )
+: dh
+  dup 0 = if drop 5 fd
+  else 1- dup df 90 lt dh end ;
+
+13 df

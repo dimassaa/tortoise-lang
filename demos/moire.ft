@@ -1,0 +1,20 @@
+# title: Moire
+# about: Two families of concentric circles, offset by 55 units. The interference does the rest.
+"#07080c" background
+1.1 width
+
+: ring
+  4 repeat dup 90 arc end
+  drop ;
+
+40 repeat
+  "#e0a458" color
+  i 3 * 1 + dup 0 setxy
+  90 seth pd ring
+end
+
+40 repeat
+  "#4fb3bf" color
+  i 3 * 1 + dup 55 + 0 setxy
+  90 seth pd ring
+end

@@ -1,0 +1,24 @@
+# title: Tree
+# about: A recursive tree. The return stack remembers each branch length while the pen explores.
+"#0a0d0b" background
+2.2 width
+
+: branch
+  dup 3 < if drop
+  else
+    dup >r
+    dup 0.35 * 95 + 72 62 hsl color
+    dup 0.085 * 1.2 max width
+    dup fd
+    30 rt
+    dup 0.72 * branch
+    60 lt
+    0.72 * branch
+    30 rt
+    pu
+    r> bk
+    pd
+  end ;
+
+90 seth
+110 branch
